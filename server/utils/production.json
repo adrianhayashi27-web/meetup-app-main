@@ -1,0 +1,5 @@
+{
+  "mongoURL": "mongoURL",
+  "jwtSecret": "jwtSecret",
+  "githubToken": "githubToken"
+}
